@@ -1,4 +1,4 @@
-const BASE_URL = "https://localhost:5000";
+const BASE_URL = "https://tailores-backend-638359847690.us-central1.run.app";
 // const BASE_URL = 'https://resumegen.onrender.com';
 // const BASE_URL = "https://tailorestest-xk3tn7p6ea-wl.a.run.app";
 // const BASE_URL = "https://app.tailores.live"

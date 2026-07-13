@@ -1,4 +1,4 @@
-const BASE_URL = "https://app.tailores.live"
+const BASE_URL = "https://tailores-backend-638359847690.us-central1.run.app"
 
 chrome.runtime.onInstalled.addListener(function(details){
     if(details.reason == "install"){
